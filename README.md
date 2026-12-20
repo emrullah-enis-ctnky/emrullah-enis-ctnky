@@ -260,8 +260,7 @@
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=emrullah-enis-ctnky&theme=tokyonight" alt="GitHub Profile Details" />
-  <br/><br/>
-  <img src="https://images.weserv.nl?url=ghchart.rshah.org/00e5a3/emrullah-enis-ctnky" alt="GitHub Contributions Chart" />
+
 </div>
 
 ---
