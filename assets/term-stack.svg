@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" width="100%" role="img" aria-label="enis@cachyos — ~/arsenal">
+  <defs>
+    <linearGradient id="visorGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <radialGradient id="helmAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .win { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .bar { fill: #161b22; }
+    .title { fill: #8b949e; font: 500 13px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .mono { font: 400 13.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+    .bold { font: 700 13.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+    .k { fill: #00e5a3; font-weight: 700; }
+    .k2 { fill: #58a6ff; font-weight: 700; }
+    .k3 { fill: #d2a8ff; font-weight: 700; }
+    .dim { fill: #8b949e; }
+    .ok { fill: #3fb950; }
+    .warn { fill: #d29922; }
+    .cur { fill: #e6edf3; animation: b 1.1s steps(1) infinite; }
+    @keyframes b { 50% { opacity: 0; } }
+  </style>
+  <rect class="win" x="1" y="1" width="958" height="283" rx="10"/>
+  <path class="bar" d="M11 1H949A10 10 0 0 1 959 11V36H1V11A10 10 0 0 1 11 1Z"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="44" cy="19" r="6" fill="#ffbd2e"/><circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text class="title" x="480" y="23" text-anchor="middle">enis@cachyos — ~/arsenal</text>
+  <text class="mono" x="24" y="66"><tspan fill="#58a6ff">~</tspan><tspan fill="#d2a8ff"> ❯ </tspan><tspan class="bold">ls -la ~/arsenal</tspan></text>
+  <g transform="translate(24, 102)"><text class="mono" y="0"><tspan class="ok" xml:space="preserve">android/   </tspan><tspan>Kotlin · MVVM · Hilt · ViewBinding</tspan></text><text class="mono" y="28"><tspan class="k2" xml:space="preserve">games/     </tspan><tspan>Godot Engine · GDScript</tspan></text><text class="mono" y="56"><tspan class="k3" xml:space="preserve">native/    </tspan><tspan>C++ · Qt Framework</tspan></text><text class="mono" y="84"><tspan class="warn" xml:space="preserve">autom/     </tspan><tspan>Python · n8n · Telegram bots</tspan></text><text class="mono" y="112"><tspan class="dim" xml:space="preserve">env/       </tspan><tspan>fish · bash · git · CachyOS / Debian</tspan></text></g>
+  
+</svg>
