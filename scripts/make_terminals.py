@@ -55,6 +55,11 @@ def term_frame(width: int, height: int, title: str, cmd: str, body: str, footer_
             f'<tspan class="cur">█</tspan></text>'
         )
 
+    # KDE Breeze Dark sağ üst pencere tuşları (minimize, maximize, close)
+    btn_min_x = width - 78
+    btn_max_x = width - 52
+    btn_cls_x = width - 26
+
     return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {width} {height}" width="100%" role="img" aria-label="{esc_title}">
   <defs>
     <clipPath id="profileClip">
@@ -98,28 +103,53 @@ def term_frame(width: int, height: int, title: str, cmd: str, body: str, footer_
     </linearGradient>
   </defs>
   <style>
-    .win {{ fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }}
-    .bar {{ fill: #161b22; }}
-    .title {{ fill: #8b949e; font: 500 13px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
+    .win {{ fill: #14181c; stroke: #31363b; stroke-width: 1.5; }}
+    .bar {{ fill: #232629; }}
+    .title {{ fill: #eff0f1; font: 500 12.5px "Noto Sans", "JetBrains Mono", ui-sans-serif, system-ui, sans-serif; opacity: 0.88; }}
+    .kde-icon {{ stroke: #eff0f1; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; fill: none; opacity: 0.78; }}
+    .kde-close-bg {{ fill: #31363b; opacity: 0.55; }}
     .mono {{ font: 400 13.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }}
     .bold {{ font: 700 13.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }}
     .k {{ fill: #00e5a3; font-weight: 700; }}
-    .k2 {{ fill: #58a6ff; font-weight: 700; }}
+    .k2 {{ fill: #3daee9; font-weight: 700; }}
     .k3 {{ fill: #d2a8ff; font-weight: 700; }}
     .dim {{ fill: #8b949e; }}
     .ok {{ fill: #3fb950; font-weight: 700; }}
     .warn {{ fill: #d29922; font-weight: 700; }}
-    .red {{ fill: #ff7b72; font-weight: 700; }}
+    .red {{ fill: #da4453; font-weight: 700; }}
     .tree {{ fill: #484f58; }}
     .cur {{ fill: #e6edf3; animation: b 1.1s steps(1) infinite; }}
     @keyframes b {{ 50% {{ opacity: 0; }} }}
   </style>
-  <rect class="win" x="1" y="1" width="{width - 2}" height="{height - 2}" rx="10"/>
-  <path class="bar" d="M11 1H{width - 11}A10 10 0 0 1 {width - 1} 11V36H1V11A10 10 0 0 1 11 1Z"/>
-  <line x1="1" y1="36" x2="{width - 1}" y2="36" stroke="#30363d" stroke-width="1"/>
-  <circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="44" cy="19" r="6" fill="#ffbd2e"/><circle cx="64" cy="19" r="6" fill="#27c93f"/>
-  <text class="title" x="{width // 2}" y="23" text-anchor="middle">{esc_title}</text>
-  <text class="mono" x="24" y="66"><tspan fill="#58a6ff">~</tspan><tspan fill="#d2a8ff"> ❯ </tspan><tspan class="bold">{esc_cmd}</tspan></text>
+
+  <!-- KDE Breeze Dark pencere gövdesi -->
+  <rect class="win" x="1" y="1" width="{width - 2}" height="{height - 2}" rx="6"/>
+  <path class="bar" d="M7 1H{width - 7}A6 6 0 0 1 {width - 1} 7V34H1V7A6 6 0 0 1 7 1Z"/>
+  <line x1="1" y1="34" x2="{width - 1}" y2="34" stroke="#3daee9" stroke-width="1" opacity="0.35"/>
+
+  <!-- Sol üst: Konsole / terminal ikonu -->
+  <g transform="translate(14, 10)">
+    <rect x="0" y="0" width="16" height="14" rx="2" fill="#1b1e20" stroke="#7f8c8d" stroke-width="1.1"/>
+    <polyline points="3.5,4.5 6.5,7 3.5,9.5" fill="none" stroke="#3daee9" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="8.5" y1="9.5" x2="12" y2="9.5" stroke="#eff0f1" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Orta: Pencere başlığı -->
+  <text class="title" x="{width // 2}" y="22" text-anchor="middle">{esc_title}</text>
+
+  <!-- Sağ üst: KDE Breeze pencere kontrol tuşları (küçült, büyüt, kapat) -->
+  <g>
+    <!-- Minimize (V / chevron veya düz çizgi — Breeze tarzı aşağı chevron) -->
+    <polyline class="kde-icon" points="{btn_min_x - 4.5},15.5 {btn_min_x},20 {btn_min_x + 4.5},15.5"/>
+    <!-- Maximize (yukarı chevron / kare — Breeze tarzı yukarı chevron) -->
+    <polyline class="kde-icon" points="{btn_max_x - 4.5},19.5 {btn_max_x},15 {btn_max_x + 4.5},19.5"/>
+    <!-- Close (yuvarlak hafif zemin + X) -->
+    <circle class="kde-close-bg" cx="{btn_cls_x}" cy="17.5" r="8"/>
+    <line class="kde-icon" x1="{btn_cls_x - 3.5}" y1="14" x2="{btn_cls_x + 3.5}" y2="21"/>
+    <line class="kde-icon" x1="{btn_cls_x + 3.5}" y1="14" x2="{btn_cls_x - 3.5}" y2="21"/>
+  </g>
+
+  <text class="mono" x="24" y="66"><tspan fill="#3daee9">~</tspan><tspan fill="#d2a8ff"> ❯ </tspan><tspan class="bold">{esc_cmd}</tspan></text>
   {body}
   {footer}
 </svg>
@@ -161,7 +191,7 @@ def profile_avatar_svg(icon_path: Path) -> str:
     return f"""<g>
   <circle cx="138" cy="224" r="97" fill="#081a2d" stroke="#2b4257" stroke-width="2.5"/>
   <image href="{data_uri}" xlink:href="{data_uri}" x="44" y="130" width="188" height="188" preserveAspectRatio="xMidYMid slice" clip-path="url(#profileClip)"/>
-  <circle cx="138" cy="224" r="94" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="138" cy="224" r="94" fill="none" stroke="#31363b" stroke-width="1.5"/>
 </g>"""
 
 
@@ -221,17 +251,17 @@ def main():
             for i, (k, v) in enumerate(neo_rows)
         )
         + """<g transform="translate(0, 248)">
-          <rect x="0" y="0" width="26" height="13" rx="2" fill="#21262d"/>
-          <rect x="28" y="0" width="26" height="13" rx="2" fill="#ff7b72"/>
+          <rect x="0" y="0" width="26" height="13" rx="2" fill="#232629"/>
+          <rect x="28" y="0" width="26" height="13" rx="2" fill="#da4453"/>
           <rect x="56" y="0" width="26" height="13" rx="2" fill="#3fb950"/>
           <rect x="84" y="0" width="26" height="13" rx="2" fill="#d29922"/>
-          <rect x="112" y="0" width="26" height="13" rx="2" fill="#58a6ff"/>
+          <rect x="112" y="0" width="26" height="13" rx="2" fill="#3daee9"/>
           <rect x="140" y="0" width="26" height="13" rx="2" fill="#bc8cff"/>
           <rect x="168" y="0" width="26" height="13" rx="2" fill="#00e5a3"/>
-          <rect x="196" y="0" width="26" height="13" rx="2" fill="#e6edf3"/>
+          <rect x="196" y="0" width="26" height="13" rx="2" fill="#eff0f1"/>
         </g></g>"""
     )
-    neo_svg = term_frame(960, 405, "enis@cachyos: ~ — fish", "neofetch", neo_body)
+    neo_svg = term_frame(960, 405, "enis@cachyos: ~ — Konsole", "neofetch", neo_body)
 
     # 2) ABOUT & PROJECTS TERMINAL
     about_lines = [
@@ -254,7 +284,7 @@ def main():
     about_svg = term_frame(
         960,
         385,
-        "enis@cachyos: ~/profile — cat",
+        "enis@cachyos: ~/profile — Konsole",
         "cat ~/about.md",
         about_body,
         'echo "Transforming ideas into reality with code."',
@@ -286,7 +316,7 @@ def main():
     arsenal_svg = term_frame(
         960,
         435,
-        "enis@cachyos: ~/tech-arsenal — tree",
+        "enis@cachyos: ~/tech-arsenal — Konsole",
         "tree -L 2 ~/tech-arsenal",
         arsenal_body,
     )
