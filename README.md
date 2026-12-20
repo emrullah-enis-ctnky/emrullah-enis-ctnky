@@ -36,7 +36,7 @@
 ### `~/published-apps`
 
 <div align="center">
-  <table width="100%">
+  <table>
     <tr>
       <td align="center" width="50%">
         <h4>Lexiona</h4>
@@ -71,69 +71,71 @@
 <details open>
   <summary><b>🎮 Godot Engine &amp; Multiplayer (4)</b></summary>
   <br/>
-  <table width="100%">
-    <tr>
-      <th align="center" width="15%">Tech</th>
-      <th align="left" width="63%">Project</th>
-      <th align="center" width="22%">Repository</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
-      </td>
-      <td>
-        <b>RobinRunnerGame-Godot</b><br/>
-        <sub>3D runner game built with Godot Engine.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/RobinRunnerGame-Godot">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open RobinRunnerGame-Godot" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
-      </td>
-      <td>
-        <b>Godot-Third-Person-Game</b><br/>
-        <sub>3D third-person game project developed in Godot.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/Godot-Third-Person-Game">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open Godot-Third-Person-Game" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
-      </td>
-      <td>
-        <b>Godot-MultiUser-Image-Share-Template</b><br/>
-        <sub>Multi-user image sharing template for Godot networking.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/Godot-MultiUser-Image-Share-Template">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open Godot-MultiUser-Image-Share-Template" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
-      </td>
-      <td>
-        <b>Simple-Godot-Multiplayer-Chat</b><br/>
-        <sub>Lightweight multiplayer chat implementation in Godot.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/Simple-Godot-Multiplayer-Chat">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open Simple-Godot-Multiplayer-Chat" />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <div align="center">
+    <table>
+      <tr>
+        <th align="center">Tech</th>
+        <th align="left">Project</th>
+        <th align="center">Repository</th>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
+        </td>
+        <td>
+          <b>RobinRunnerGame-Godot</b><br/>
+          <sub>3D runner game built with Godot Engine.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/RobinRunnerGame-Godot">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open RobinRunnerGame-Godot" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
+        </td>
+        <td>
+          <b>Godot-Third-Person-Game</b><br/>
+          <sub>3D third-person game project developed in Godot.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/Godot-Third-Person-Game">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open Godot-Third-Person-Game" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
+        </td>
+        <td>
+          <b>Godot-MultiUser-Image-Share-Template</b><br/>
+          <sub>Multi-user image sharing template for Godot networking.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/Godot-MultiUser-Image-Share-Template">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open Godot-MultiUser-Image-Share-Template" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=godot&theme=dark" height="34" alt="Godot / GDScript" title="Godot / GDScript" />
+        </td>
+        <td>
+          <b>Simple-Godot-Multiplayer-Chat</b><br/>
+          <sub>Lightweight multiplayer chat implementation in Godot.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/Simple-Godot-Multiplayer-Chat">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=00e5a3" height="28" alt="Open Simple-Godot-Multiplayer-Chat" />
+          </a>
+        </td>
+      </tr>
+    </table>
+  </div>
 </details>
 
 <br/>
@@ -141,41 +143,43 @@
 <details open>
   <summary><b>⚙️ Automation, AI &amp; Utilities (2)</b></summary>
   <br/>
-  <table width="100%">
-    <tr>
-      <th align="center" width="15%">Tech</th>
-      <th align="left" width="63%">Project</th>
-      <th align="center" width="22%">Repository</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=python&theme=dark" height="34" alt="Python" title="Python" />
-      </td>
-      <td>
-        <b>AI-Based-Auto-Video-Importer-for-Youtube</b><br/>
-        <sub>AI-powered automated video import pipeline for YouTube.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/AI-Based-Auto-Video-Importer-for-Youtube">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=d29922" height="28" alt="Open AI-Based-Auto-Video-Importer-for-Youtube" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" height="34" alt="JavaScript" title="JavaScript" />
-      </td>
-      <td>
-        <b>Minecraft-Server-Controller</b><br/>
-        <sub>Server management and control utility for Minecraft instances.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/Minecraft-Server-Controller">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=d29922" height="28" alt="Open Minecraft-Server-Controller" />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <div align="center">
+    <table>
+      <tr>
+        <th align="center">Tech</th>
+        <th align="left">Project</th>
+        <th align="center">Repository</th>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=python&theme=dark" height="34" alt="Python" title="Python" />
+        </td>
+        <td>
+          <b>AI-Based-Auto-Video-Importer-for-Youtube</b><br/>
+          <sub>AI-powered automated video import pipeline for YouTube.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/AI-Based-Auto-Video-Importer-for-Youtube">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=d29922" height="28" alt="Open AI-Based-Auto-Video-Importer-for-Youtube" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=js&theme=dark" height="34" alt="JavaScript" title="JavaScript" />
+        </td>
+        <td>
+          <b>Minecraft-Server-Controller</b><br/>
+          <sub>Server management and control utility for Minecraft instances.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/Minecraft-Server-Controller">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=d29922" height="28" alt="Open Minecraft-Server-Controller" />
+          </a>
+        </td>
+      </tr>
+    </table>
+  </div>
 </details>
 
 <br/>
@@ -183,69 +187,71 @@
 <details open>
   <summary><b>🖥️ C++ / Qt Desktop &amp; Linux (4)</b></summary>
   <br/>
-  <table width="100%">
-    <tr>
-      <th align="center" width="15%">Tech</th>
-      <th align="left" width="63%">Project</th>
-      <th align="center" width="22%">Repository</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=cpp,qt&theme=dark" height="34" alt="C++ & Qt" title="C++ & Qt" />
-      </td>
-      <td>
-        <b>notepad_basic_in_QT_Framework</b><br/>
-        <sub>Lightweight Notepad desktop application built with Qt Framework.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/notepad_basic_in_QT_Framework">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" height="28" alt="Open notepad_basic_in_QT_Framework" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=cpp,qt&theme=dark" height="34" alt="C++ & Qt" title="C++ & Qt" />
-      </td>
-      <td>
-        <b>QFileDialog_open_template</b><br/>
-        <sub>Reusable Qt <code>QFileDialog</code> template for file-open workflows.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/QFileDialog_open_template">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" height="28" alt="Open QFileDialog_open_template" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=cpp,qt&theme=dark" height="34" alt="C++ & Qt" title="C++ & Qt" />
-      </td>
-      <td>
-        <b>StopWatch-tr</b><br/>
-        <sub>Desktop stopwatch utility with Turkish interface.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/StopWatch-tr">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" height="28" alt="Open StopWatch-tr" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="34" alt="Linux" title="Linux" />
-      </td>
-      <td>
-        <b>linux_kernel_update_error</b><br/>
-        <sub>Troubleshooting notes and fixes for Linux kernel update issues.</sub>
-      </td>
-      <td align="center">
-        <a href="https://github.com/emrullah-enis-ctnky/linux_kernel_update_error">
-          <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=ff7b72" height="28" alt="Open linux_kernel_update_error" />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <div align="center">
+    <table>
+      <tr>
+        <th align="center">Tech</th>
+        <th align="left">Project</th>
+        <th align="center">Repository</th>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=cpp,qt&theme=dark" height="34" alt="C++ & Qt" title="C++ & Qt" />
+        </td>
+        <td>
+          <b>notepad_basic_in_QT_Framework</b><br/>
+          <sub>Lightweight Notepad desktop application built with Qt Framework.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/notepad_basic_in_QT_Framework">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" height="28" alt="Open notepad_basic_in_QT_Framework" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=cpp,qt&theme=dark" height="34" alt="C++ & Qt" title="C++ & Qt" />
+        </td>
+        <td>
+          <b>QFileDialog_open_template</b><br/>
+          <sub>Reusable Qt <code>QFileDialog</code> template for file-open workflows.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/QFileDialog_open_template">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" height="28" alt="Open QFileDialog_open_template" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=cpp,qt&theme=dark" height="34" alt="C++ & Qt" title="C++ & Qt" />
+        </td>
+        <td>
+          <b>StopWatch-tr</b><br/>
+          <sub>Desktop stopwatch utility with Turkish interface.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/StopWatch-tr">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" height="28" alt="Open StopWatch-tr" />
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="34" alt="Linux" title="Linux" />
+        </td>
+        <td>
+          <b>linux_kernel_update_error</b><br/>
+          <sub>Troubleshooting notes and fixes for Linux kernel update issues.</sub>
+        </td>
+        <td align="center">
+          <a href="https://github.com/emrullah-enis-ctnky/linux_kernel_update_error">
+            <img src="https://img.shields.io/badge/Open_Repo-161b22?style=for-the-badge&logo=github&logoColor=ff7b72" height="28" alt="Open linux_kernel_update_error" />
+          </a>
+        </td>
+      </tr>
+    </table>
+  </div>
 </details>
 
 ---
