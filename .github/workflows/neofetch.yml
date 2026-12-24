@@ -2,6 +2,12 @@ name: Update Terminal README
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/make_terminals.py"
+      - "assets/profile_icon.png"
   schedule:
     - cron: "0 3 * * *" # Daily at 03:00 UTC (06:00 TRT)
 

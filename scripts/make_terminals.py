@@ -206,9 +206,10 @@ def main():
     public_repos = user.get("public_repos", len(repo_list))
     followers = user.get("followers", 0)
     stars = sum(r.get("stargazers_count", 0) for r in repo_list)
+    excluded_repos = {USER.lower(), "profile-conf"}
     project_repos = [
         r for r in repo_list
-        if r.get("name") and r["name"].lower() != USER.lower()
+        if r.get("name") and r["name"].lower() not in excluded_repos
     ]
     last_repo = project_repos[0]["name"][:24] if project_repos else "n/a"
 
